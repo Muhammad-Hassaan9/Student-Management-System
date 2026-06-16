@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Build folders
+bin/
+obj/
+
+# NuGet packages (optional)
+packages/
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
